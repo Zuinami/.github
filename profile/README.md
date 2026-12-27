@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aonami-Studio/.github/main/assets/aonami-header.svg" alt="Aonami Studio" width="600">
+  <img src="https://raw.githubusercontent.com/Zuinami/.github/main/assets/zuinami-header.svg" alt="Zuinami Studio" width="600">
 </p>
 
 <p align="center">
-  <b>青波 · Aonami Studio</b><br>
+  <b>Zuinami Studio</b><br>
   A small indie dev studio from Thailand 🌊<br>
   สตูดิโอนักพัฒนาเล็ก ๆ จากประเทศไทย
 </p>
@@ -16,5 +16,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aonami-Studio/.github/main/assets/aonami-icon-circle.png" width="64" alt="Aonami icon">
+  <img src="https://raw.githubusercontent.com/Zuinami/.github/main/assets/zuinami-icon-circle.svg" width="64" alt="Zuinami icon">
 </p>
